@@ -1,0 +1,11 @@
+{
+  "name": "nesereznyi-proekt",
+  "version": "1.0.0",
+  "description": "Несерьёзный проект — шахматы с фонком и мемами, Telegram Mini App",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "bot": "node bot/bot.js"
+  },
+  "engines": { "node": ">=18" }
+}
